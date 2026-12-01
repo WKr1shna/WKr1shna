@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090909,50:1A0A0D,100:8B0000&text=Krishna%20Negi&fontSize=52&fontColor=E8E8E8&fontAlignY=38&desc=Software%20Development%20%7C%20Open%20Source%20%7C%20Problem%20Solving&descAlignY=60&descSize=15" width="100%" alt="Krishna Negi" />
+<img src="assets/profile-banner.png" width="100%" alt="Krishna Negi — Software Development | Open Source | Problem Solving" />
 
 <br/>
 

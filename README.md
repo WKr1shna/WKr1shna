@@ -2,267 +2,248 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:6C63FF,50:8A5CF6,100:00C2FF&text=Krishna%20Negi&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Software%20Development%20%7C%20Open%20Source%20%7C%20Problem%20Solving&descAlignY=59&descSize=16" width="100%" alt="Krishna Negi profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090909,50:1A0A0D,100:8B0000&text=Krishna%20Negi&fontSize=52&fontColor=E8E8E8&fontAlignY=38&desc=Software%20Development%20%7C%20Open%20Source%20%7C%20Problem%20Solving&descAlignY=60&descSize=15" width="100%" alt="Krishna Negi" />
 
-<a href="https://www.linkedin.com/in/krishnanegi7/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+<br/>
+
 <a href="https://github.com/WKr1shna">
-<img src="https://img.shields.io/badge/GitHub-WKr1shna-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/krishnanegi7/">
+<img src="https://img.shields.io/badge/LinkedIn-181818?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 
-### Computer Science Engineering Student · Developer · Open-Source Contributor
+### Computer Science Student · Developer · Open-Source Contributor
 
-*Building software, contributing to real-world projects, and learning through collaboration.*
+*Between logic and creativity, somewhere in the process of becoming.*
 
 </div>
 
----
-
-## 👋 About Me
-
-I'm a B.E. student specializing in **Computer Science (AI/ML)** with an interest in software engineering, backend development, problem-solving, and open-source communities.
-
-I enjoy exploring existing codebases, understanding software architecture, implementing improvements, writing tests, and collaborating with developers to solve real-world engineering problems.
-
-- 🎓 Pursuing a B.E. in Computer Science (AI/ML).
-- 💻 Building full-stack applications and backend systems.
-- 🌍 Contributing to open-source projects across different ecosystems.
-- 🧠 Practising Data Structures and Algorithms.
-- 📱 Exploring Android development with Kotlin.
-- 🚀 Continuously learning through building, debugging, and collaboration.
-
----
-
-## 🏆 Highlights
+<br/>
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-### 🎓 Academic Achievement
-
-**Scholarship Recipient**
-
-Awarded a scholarship following a scholarship advancement interview.
-
-</td>
-<td align="center" width="50%">
-
-### 🌍 Open Source
-
-**Multiple Projects**
-
-Contributions across Kubescape, Drupal, and MusicBlocks.
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 💻 Engineering
-
-**Real-world Development**
-
-Experience with testing, debugging, code reviews, and CI workflows.
-
-</td>
-<td align="center" width="50%">
-
-### 🧩 Problem Solving
-
-**Data Structures & Algorithms**
-
-Continuously developing algorithmic thinking and implementation skills.
-
-</td>
-</tr>
-</table>
+`// building quietly. learning constantly. leaving something behind.`
 
 </div>
 
 ---
 
-## 🌍 Open Source Contributions
+## 01 — About
 
-I enjoy contributing to established open-source projects, understanding their architecture, addressing issues, and improving code quality through testing and collaboration.
+I'm a B.E. student specializing in **Computer Science (AI/ML)**, interested in software engineering, backend development, problem-solving, and open-source communities.
 
-### ☸️ Kubescape
+I enjoy exploring unfamiliar codebases, understanding how systems work, solving problems, and turning ideas into functional software.
 
-**Go · Testing · CI/CD · Cloud Native Security**
+```text
+Currently:
+    Learning        → Data Structures & Algorithms
+    Building        → Full-stack applications
+    Contributing    → Open-source software
+    Exploring      → Android development with Kotlin
+```
 
-Worked on improving input safety, output handling, validation, filesystem operations, and automated test coverage.
-
-**Selected Pull Requests**
-
-- [PR #4606 — Prevent overwriting user inputs](https://github.com/kubescape/kubescape/pull/4606)
-  - Improved safety around user-supplied inputs and output paths.
-  - Addressed filesystem and staging edge cases.
-  - Added tests for output safety and input handling.
-  - Worked through reviewer feedback and CI/linting issues.
-
-- [PR #5059 — ActionPrint field ordering](https://github.com/kubescape/kubescape/pull/5059)
-  - Updated the `ActionPrint` structure to move `LogOutputFile` to the end.
-  - Addressed compatibility considerations and reviewer feedback.
-  - Received reviewer approval and LGTM.
-
-**Technologies:** Go · Unit Testing · Code Review · CI/CD · Input Validation
-
-[Explore Kubescape →](https://github.com/kubescape/kubescape)
-
-### 🧩 Drupal
-
-**PHP · Drupal APIs · PHPUnit · Kernel Testing**
-
-Contributed to multiple Drupal projects, focusing on functionality improvements, integration behavior, testing, and review feedback.
-
-**Selected Contributions**
-
-- **Admin Navigation**
-  - Worked on making top-level navigation items clickable.
-  - Addressed implementation feedback and validated changes.
-  - [Merge Request !2](https://git.drupalcode.org/project/admin_navigation/-/merge_requests/2)
-
-- **Office Hours — Recurring Date Field Formatter**
-  - Worked on recurring date field formatter support.
-  - Improved formatter settings kernel-test coverage.
-  - Investigated field-definition caching and entity display reload behavior.
-  - [Issue #3622207](https://www.drupal.org/project/office_hours/issues/3622207)
-
-- **Display Builder**
-  - Worked on an issue involving the Display Builder project.
-  - Focused on implementation and review-related improvements.
-  - [Issue #3634810](https://www.drupal.org/project/display_builder/issues/3634810)
-
-**Technologies:** PHP · Drupal · PHPUnit · Kernel Testing · Git
-
-[Explore Drupal →](https://www.drupal.org/)
-
-### 🎼 MusicBlocks
-
-**JavaScript · MusicXML · Code Quality · Testing**
-
-Contributed improvements to the MusicBlocks codebase, focusing on code maintenance and music notation parsing.
-
-**Areas of Contribution**
-
-- Removed commented-out debugging statements.
-- Improved MusicXML pitch parsing for double accidentals.
-- Updated and validated automated tests.
-- Worked with existing parsing logic and repository conventions.
-
-**Technologies:** JavaScript · Regular Expressions · Testing · Git
-
-[Explore MusicBlocks →](https://github.com/sugarlabs/musicblocks)
+- 🎓 B.E. in Computer Science (AI/ML)
+- 💻 Interested in backend engineering and full-stack development
+- 🌍 Contributing to open-source projects
+- 🧠 Continuously improving problem-solving skills
+- 📱 Exploring Kotlin and Android development
 
 ---
 
-## 🚀 Featured Projects
+## 02 — Technologies
 
-### 🎬 Wysteria — Movie Discovery & Tracking Platform
+<div align="center">
 
-A full-stack movie discovery platform designed to help users explore films, discover series, and manage their personal movie experience.
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,php,go&theme=dark" />
+
+### Development
+
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express,mongodb,bootstrap&theme=dark" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,kotlin&theme=dark" />
+
+</div>
+
+---
+
+## 03 — Selected Work
+
+### 🎬 Wysteria
+
+<sub>Movie Discovery & Tracking Platform</sub>
+
+A full-stack application designed to make discovering movies and managing a personal watchlist a little more enjoyable.
 
 **Features**
 
-- 🎥 Movie and TV series discovery.
-- 🔎 Search and browse through a movie library.
-- 🎭 Genre and release-year filtering.
-- ⭐ Sorting by popularity, ratings, and latest releases.
-- 📚 Personal watchlist and movie tracking.
-- 🎲 Surprise picks for discovering something new.
+- Movie and TV series discovery
+- Search and browsing
+- Genre and release-year filtering
+- Sorting by popularity, ratings, and release date
+- Watchlist and movie tracking
+- Surprise picks
 
-**Tech Stack**
+**Stack**
 
-`Node.js` `Express.js` `MongoDB` `Mongoose` `EJS` `JavaScript` `Bootstrap` `TMDB API`
+`Node.js` · `Express` · `MongoDB` · `Mongoose` · `EJS` · `Bootstrap` · `TMDB API`
 
 <div align="center">
 
 <a href="https://wysteria-livid.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Wysteria-8A5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Wysteria" />
+<img src="https://img.shields.io/badge/ENTER_WYSTERIA-8B0000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
 
-[View Repository →](YOUR_WYSTERIA_REPOSITORY_URL)
-
-### 💡 More Projects
-
-I also explore ideas involving web applications, interactive experiences, algorithms, and Android development.
-
-[Explore all my repositories →](https://github.com/WKr1shna?tab=repositories)
+[Source Code →](YOUR_WYSTERIA_REPOSITORY_URL)
 
 ---
 
-## 🛠️ Tech Stack
+### 🎼 MusicBlocks
+
+<sub>Open Source · JavaScript</sub>
+
+Contributed improvements to an open-source music programming environment.
+
+- Removed commented debugging statements.
+- Improved MusicXML parsing for double accidentals.
+- Updated and validated tests.
+- Worked within existing codebase conventions.
+
+`JavaScript` · `Parsing` · `Regular Expressions` · `Testing`
+
+[Repository →](https://github.com/sugarlabs/musicblocks)
+
+---
+
+## 04 — Open Source
+
+<sub>Small changes. Real codebases. Continuous learning.</sub>
+
+### ☸️ Kubescape
+
+Contributed to a cloud-native security project, focusing on safer input handling, output behavior, validation, and testing.
+
+**PR #4606 — Input Safety**
+
+- Improved safeguards against overwriting user inputs.
+- Addressed filesystem and output-handling edge cases.
+- Added and updated tests.
+- Worked through CI, linting, and reviewer feedback.
+
+[View Pull Request →](https://github.com/kubescape/kubescape/pull/4606)
+
+**PR #5059 — ActionPrint**
+
+- Updated field ordering in `ActionPrint`.
+- Addressed compatibility considerations and reviewer feedback.
+- Received reviewer approval and LGTM.
+
+[View Pull Request →](https://github.com/kubescape/kubescape/pull/5059)
+
+`Go` · `Testing` · `CI/CD` · `Code Review`
+
+---
+
+### 🧩 Drupal
+
+Contributed to Drupal projects involving functionality improvements, integration behavior, and automated testing.
+
+**Admin Navigation**
+
+- Worked on making top-level navigation items clickable.
+- Addressed feedback and validated implementation.
+
+[Merge Request !2 →](https://git.drupalcode.org/project/admin_navigation/-/merge_requests/2)
+
+**Office Hours**
+
+- Worked on recurring date field formatter support.
+- Improved kernel-test coverage.
+- Investigated field-definition caching and entity display reload behavior.
+
+[Issue #3622207 →](https://www.drupal.org/project/office_hours/issues/3622207)
+
+**Display Builder**
+
+- Worked on an issue within the Display Builder project.
+
+[Issue #3634810 →](https://www.drupal.org/project/display_builder/issues/3634810)
+
+`PHP` · `Drupal` · `PHPUnit` · `Kernel Testing`
+
+---
+
+## 05 — Beyond the Code
 
 <div align="center">
 
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,php,go&theme=dark" alt="C++, C, Python, JavaScript, PHP and Go" />
-
-**Web Development & Backend**
-
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,express,mongodb,bootstrap&theme=dark" alt="HTML, CSS, Node.js, Express, MongoDB and Bootstrap" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,kotlin&theme=dark" alt="Git, GitHub, VS Code, Postman and Kotlin" />
+<img src="https://img.shields.io/badge/Academic-Scholarship%20Recipient-8B0000?style=flat-square" />
 
 </div>
 
----
+Awarded a scholarship following a scholarship advancement interview.
 
-## 📚 Currently Exploring
-
-- Advanced Data Structures and Algorithms.
-- Backend engineering and scalable application architecture.
-- Software testing and CI/CD workflows.
-- Kotlin and Android application development.
-- Open-source collaboration and software engineering practices.
+Beyond academics, I spend time solving algorithmic problems, exploring development tools, building projects, and learning from other engineers.
 
 ---
 
-## 📊 GitHub Statistics
+## 06 — Currently
+
+```text
+[ learning ]     Advanced DSA and algorithmic problem solving
+[ building ]     Full-stack applications
+[ exploring ]    Backend architecture and system design
+[ learning ]     Kotlin / Android
+[ contributing ] Open-source software
+```
+
+---
+
+## 07 — GitHub
 
 <div align="center">
 
 <a href="https://github.com/WKr1shna">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=WKr1shna&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=WKr1shna&show_icons=true&theme=dark&bg_color=090909&title_color=8B0000&icon_color=8B0000&text_color=C9C9C9&hide_border=true&rank_icon=github&include_all_commits=true" />
 </a>
 
 <a href="https://github.com/WKr1shna">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WKr1shna&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used programming languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WKr1shna&layout=compact&theme=dark&bg_color=090909&title_color=8B0000&text_color=C9C9C9&hide_border=true&langs_count=6" />
 </a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=WKr1shna&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=WKr1shna&theme=dark&background=090909&ring=8B0000&fire=8B0000&currStreakLabel=8B0000&sideLabels=C9C9C9&dates=777777&hide_border=true" width="70%" />
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on meaningful projects, and contributing to open-source initiatives.
+## 08 — Contact
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/krishnanegi7/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="https://github.com/WKr1shna">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-Explore-181818?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-*Learning by building. Growing through open source. Improving with every contribution.*
+<sub>Somewhere between what I know and what I'm yet to learn.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:8A5CF6,100:00C2FF&height=110&section=footer" width="100%" alt="" />
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:8B0000,50:1A0A0D,100:090909" width="100%" />
 
 </div>
+
